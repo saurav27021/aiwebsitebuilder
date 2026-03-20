@@ -27,6 +27,7 @@ app.use("/api/billing", billingRouter)
 
 
 app.listen(port, () => {
+    console.log(process.env.FRONTEND_URL);
     console.log("server started")
     connectDb()
 })
